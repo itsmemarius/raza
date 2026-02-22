@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}{{name}}{% endblock %}
+
+{% block content %}
+
+    <p>
+        Hello, {{name}}, whats'up?
+        We know you like this:
+    </p>
+            <ul>
+            {% for i in params %}
+                <li>
+                    {{i}}
+                </li>
+            {% endfor %}
+        </ul>
+
+{% endblock %}
